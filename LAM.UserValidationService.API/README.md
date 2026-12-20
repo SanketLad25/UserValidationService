@@ -56,6 +56,16 @@ Invoke-RestMethod -Method Post `
 dotnet run --project LAM.UserValidationService.API/LAM.UserValidationService.API.csproj
 ```
 
+In Development, open Swagger UI at:
+
+```text
+http://localhost:5138/swagger
+```
+
+In Swagger UI, click **Authorize** and enter `dummy` for local Development
+authentication. The API accepts it as `Authorization: Bearer dummy`. Swagger UI
+is enabled only in the Development environment.
+
 Start a job:
 
 ```text

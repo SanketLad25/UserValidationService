@@ -17,3 +17,4 @@ D:\Prasad\Proj1\LAM.UserValidationService.Application\obj\Debug\net10.0\LAM.User
 D:\Prasad\Proj1\LAM.UserValidationService.Application\obj\Debug\net10.0\refint\LAM.UserValidationService.Application.dll
 D:\Prasad\Proj1\LAM.UserValidationService.Application\obj\Debug\net10.0\LAM.UserValidationService.Application.pdb
 D:\Prasad\Proj1\LAM.UserValidationService.Application\obj\Debug\net10.0\ref\LAM.UserValidationService.Application.dll
+D:\Prasad\Proj1\LAM.UserValidationService.Application\obj\Debug\net10.0\LAM.UserValidationService.Application.sourcelink.json

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LAM.UserValidationService.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f0f8a6f6f54ed7bdf1b5862a7fb7fa9fdcadf2cf")]
 [assembly: System.Reflection.AssemblyProductAttribute("LAM.UserValidationService.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LAM.UserValidationService.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

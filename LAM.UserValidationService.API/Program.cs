@@ -10,11 +10,33 @@ using LAM.UserValidationService.Infrastructure.SignalR;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using LAM.UserValidationService.API.Authentication;
 using Microsoft.AspNetCore.Authentication;
+using Microsoft.OpenApi;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
+builder.Services.AddSwaggerGen(options =>
+{
+    options.SwaggerDoc("v1", new OpenApiInfo
+    {
+        Title = "LAM User Validation API",
+        Version = "v1"
+    });
+
+    options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+    {
+        Type = SecuritySchemeType.Http,
+        Scheme = "bearer",
+        BearerFormat = "JWT",
+        Description = "Development: enter `dummy`. Production: enter your JWT access token."
+    });
+
+    options.AddSecurityRequirement(document => new OpenApiSecurityRequirement
+    {
+        [new OpenApiSecuritySchemeReference("Bearer", document)] = []
+    });
+});
 builder.Services.AddSignalR();
 
 builder.Services.Configure<UserValidationSettings>(
@@ -70,7 +92,14 @@ builder.Services.AddAuthorization();
 var app = builder.Build();
 
 if (app.Environment.IsDevelopment())
+{
     app.MapOpenApi();
+    app.UseSwagger();
+    app.UseSwaggerUI(options =>
+    {
+        options.SwaggerEndpoint("/swagger/v1/swagger.json", "LAM User Validation API v1");
+    });
+}
 
 app.UseHttpsRedirection();
 app.UseAuthentication();

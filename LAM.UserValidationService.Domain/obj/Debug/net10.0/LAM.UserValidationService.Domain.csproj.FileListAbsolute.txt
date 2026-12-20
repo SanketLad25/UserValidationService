@@ -9,4 +9,5 @@ D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\LAM.UserValid
 D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\refint\LAM.UserValidationService.Domain.dll
 D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\LAM.UserValidationService.Domain.pdb
 D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\ref\LAM.UserValidationService.Domain.dll
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\LAM.UserValidationService.Domain.sourcelink.json
 D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\LAM.User.B10BA1B8.Up2Date
