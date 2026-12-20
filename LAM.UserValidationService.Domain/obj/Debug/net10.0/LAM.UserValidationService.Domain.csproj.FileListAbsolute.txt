@@ -1,0 +1,12 @@
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\bin\Debug\net10.0\LAM.UserValidationService.Domain.deps.json
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\bin\Debug\net10.0\LAM.UserValidationService.Domain.dll
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\bin\Debug\net10.0\LAM.UserValidationService.Domain.pdb
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\LAM.UserValidationService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\LAM.UserValidationService.Domain.AssemblyInfoInputs.cache
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\LAM.UserValidationService.Domain.AssemblyInfo.cs
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\LAM.UserValidationService.Domain.csproj.CoreCompileInputs.cache
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\LAM.UserValidationService.Domain.dll
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\refint\LAM.UserValidationService.Domain.dll
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\LAM.UserValidationService.Domain.pdb
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\ref\LAM.UserValidationService.Domain.dll
+D:\Prasad\Proj1\LAM.UserValidationService.Domain\obj\Debug\net10.0\LAM.User.B10BA1B8.Up2Date

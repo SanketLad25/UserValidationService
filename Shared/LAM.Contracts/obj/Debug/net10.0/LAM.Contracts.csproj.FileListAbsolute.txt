@@ -1,0 +1,12 @@
+D:\Prasad\Proj1\Shared\LAM.Contracts\bin\Debug\net10.0\LAM.Contracts.deps.json
+D:\Prasad\Proj1\Shared\LAM.Contracts\bin\Debug\net10.0\LAM.Contracts.dll
+D:\Prasad\Proj1\Shared\LAM.Contracts\bin\Debug\net10.0\LAM.Contracts.pdb
+D:\Prasad\Proj1\Shared\LAM.Contracts\obj\Debug\net10.0\LAM.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\Prasad\Proj1\Shared\LAM.Contracts\obj\Debug\net10.0\LAM.Contracts.AssemblyInfoInputs.cache
+D:\Prasad\Proj1\Shared\LAM.Contracts\obj\Debug\net10.0\LAM.Contracts.AssemblyInfo.cs
+D:\Prasad\Proj1\Shared\LAM.Contracts\obj\Debug\net10.0\LAM.Contracts.csproj.CoreCompileInputs.cache
+D:\Prasad\Proj1\Shared\LAM.Contracts\obj\Debug\net10.0\LAM.Contracts.dll
+D:\Prasad\Proj1\Shared\LAM.Contracts\obj\Debug\net10.0\refint\LAM.Contracts.dll
+D:\Prasad\Proj1\Shared\LAM.Contracts\obj\Debug\net10.0\LAM.Contracts.pdb
+D:\Prasad\Proj1\Shared\LAM.Contracts\obj\Debug\net10.0\ref\LAM.Contracts.dll
+D:\Prasad\Proj1\Shared\LAM.Contracts\obj\Debug\net10.0\LAM.Cont.880AB176.Up2Date

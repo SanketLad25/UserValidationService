@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Shared/">
+    <Project Path="Shared/LAM.CommonMessages/LAM.CommonMessages.csproj" />
+    <Project Path="Shared/LAM.Contracts/LAM.Contracts.csproj" />
+    <Project Path="Shared/LAM.Dapper/LAM.Dapper.csproj" />
+    <Project Path="Shared/LAM.EntityFramework/LAM.EntityFramework.csproj" />
+  </Folder>
+  <Project Path="LAM.UserValidationService.API/LAM.UserValidationService.API.csproj" />
+  <Project Path="LAM.UserValidationService.Application/LAM.UserValidationService.Application.csproj" />
+  <Project Path="LAM.UserValidationService.Domain/LAM.UserValidationService.Domain.csproj" />
+  <Project Path="LAM.UserValidationService.Infrastructure/LAM.UserValidationService.Infrastructure.csproj" />
+</Solution>

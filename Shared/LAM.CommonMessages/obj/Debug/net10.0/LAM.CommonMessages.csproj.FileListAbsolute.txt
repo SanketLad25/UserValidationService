@@ -1,0 +1,12 @@
+D:\Prasad\Proj1\Shared\LAM.CommonMessages\bin\Debug\net10.0\LAM.CommonMessages.deps.json
+D:\Prasad\Proj1\Shared\LAM.CommonMessages\bin\Debug\net10.0\LAM.CommonMessages.dll
+D:\Prasad\Proj1\Shared\LAM.CommonMessages\bin\Debug\net10.0\LAM.CommonMessages.pdb
+D:\Prasad\Proj1\Shared\LAM.CommonMessages\obj\Debug\net10.0\LAM.CommonMessages.GeneratedMSBuildEditorConfig.editorconfig
+D:\Prasad\Proj1\Shared\LAM.CommonMessages\obj\Debug\net10.0\LAM.CommonMessages.AssemblyInfoInputs.cache
+D:\Prasad\Proj1\Shared\LAM.CommonMessages\obj\Debug\net10.0\LAM.CommonMessages.AssemblyInfo.cs
+D:\Prasad\Proj1\Shared\LAM.CommonMessages\obj\Debug\net10.0\LAM.CommonMessages.csproj.CoreCompileInputs.cache
+D:\Prasad\Proj1\Shared\LAM.CommonMessages\obj\Debug\net10.0\LAM.CommonMessages.dll
+D:\Prasad\Proj1\Shared\LAM.CommonMessages\obj\Debug\net10.0\refint\LAM.CommonMessages.dll
+D:\Prasad\Proj1\Shared\LAM.CommonMessages\obj\Debug\net10.0\LAM.CommonMessages.pdb
+D:\Prasad\Proj1\Shared\LAM.CommonMessages\obj\Debug\net10.0\ref\LAM.CommonMessages.dll
+D:\Prasad\Proj1\Shared\LAM.CommonMessages\obj\Debug\net10.0\LAM.Comm.7FBCE67C.Up2Date

@@ -1,0 +1,12 @@
+D:\Prasad\Proj1\Shared\LAM.Dapper\bin\Debug\net10.0\LAM.Dapper.deps.json
+D:\Prasad\Proj1\Shared\LAM.Dapper\bin\Debug\net10.0\LAM.Dapper.dll
+D:\Prasad\Proj1\Shared\LAM.Dapper\bin\Debug\net10.0\LAM.Dapper.pdb
+D:\Prasad\Proj1\Shared\LAM.Dapper\obj\Debug\net10.0\LAM.Dapper.GeneratedMSBuildEditorConfig.editorconfig
+D:\Prasad\Proj1\Shared\LAM.Dapper\obj\Debug\net10.0\LAM.Dapper.AssemblyInfoInputs.cache
+D:\Prasad\Proj1\Shared\LAM.Dapper\obj\Debug\net10.0\LAM.Dapper.AssemblyInfo.cs
+D:\Prasad\Proj1\Shared\LAM.Dapper\obj\Debug\net10.0\LAM.Dapper.csproj.CoreCompileInputs.cache
+D:\Prasad\Proj1\Shared\LAM.Dapper\obj\Debug\net10.0\LAM.Dapper.dll
+D:\Prasad\Proj1\Shared\LAM.Dapper\obj\Debug\net10.0\refint\LAM.Dapper.dll
+D:\Prasad\Proj1\Shared\LAM.Dapper\obj\Debug\net10.0\LAM.Dapper.pdb
+D:\Prasad\Proj1\Shared\LAM.Dapper\obj\Debug\net10.0\ref\LAM.Dapper.dll
+D:\Prasad\Proj1\Shared\LAM.Dapper\obj\Debug\net10.0\LAM.Dapper.csproj.Up2Date
